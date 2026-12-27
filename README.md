@@ -2,16 +2,18 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/signature-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/signature-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg">
-  <img src="assets/signature-light.svg" width="100%" alt="Said El Fariss, written in pixel letters and scored like a code-duel frontend submission: 100.00, solved, above the 98 threshold">
+  <img src="assets/signature-light.svg" width="100%" alt="Said El Fariss, written in pixel letters and scored like a code-duel frontend submission: 100.00, solved, above the 98 threshold of HTML duels">
 </picture>
 
 # Full stack, down to the row lock.
 
 **Full Stack Web Developer, open to internships and freelance projects**<br>
-Based in Morocco, working remote or in Morocco.
+Based in Morocco, available on site or remote.
 
 <a href="https://www.linkedin.com/in/said-el-fariss"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" height="36" alt="LinkedIn"></picture></a>&nbsp;
 <a href="https://said-el-fariss-3d-portfolio.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><img src="assets/btn-portfolio-light.svg" height="36" alt="Portfolio"></picture></a>
+
+Email: [said.elfariss.dev@gmail.com](mailto:said.elfariss.dev@gmail.com)
 
 ## Projects
 
@@ -35,9 +37,13 @@ A personal project, built in phases, with Claude Code as my AI assistant. Node.j
 </picture>
 </a>
 
-A personal full-stack project: a car rental web app in French, priced in dirhams. Customers search by agency and dates, book in four steps and download their voucher and invoice as PDFs. The agency answers requests, hands over cars and follows invoices from a back office with a two-week planning. A booking locks the car's row before checking availability, so two customers can never get the same car for the same hours, and prices are computed only on the server, in exact decimals.
+A personal full-stack project: a car rental web app in French, priced in dirhams. Customers search by agency and dates, book in four steps and download their voucher and invoice as PDFs. The agency answers requests, hands over cars and follows invoices from a back office with a two-week planning. A booking locks the car's row before checking availability, to prevent two customers from booking the same car for the same hours, and prices are computed only on the server, in exact decimals.
 
-React and Tailwind CSS in the browser, a Laravel REST API with MySQL behind it. **[Code →](https://github.com/ElFarisssaid19/tomobilti)**
+Built in phases, with Claude Code as my AI assistant. React and Tailwind CSS in the browser, a Laravel REST API with MySQL behind it. **[Code →](https://github.com/ElFarisssaid19/tomobilti)**
+
+## Experience
+
+**NajmiNet Innovations**, one-month internship (July to August 2026). Built a SaaS accounting platform for small businesses with PHP, MySQL and Docker, including Google sign-in and PayPal checkout.
 
 ## Tools
 
